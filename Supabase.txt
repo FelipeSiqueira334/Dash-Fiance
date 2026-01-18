@@ -1,0 +1,36 @@
+Você é um engenheiro Python. Crie um backend FastAPI para importar arquivos OFX e salvar transações em Postgres (Supabase).
+Requisitos:
+1) Endpoint POST /import/ofx recebendo arquivo .ofx (multipart/form-data).
+2) Usar ofxparse para extrair: date, amount, payee, memo, fitid.
+3) Normalizar campos (strip, upper opcional, amount float/decimal).
+4) Upsert por (account_id, fitid) para evitar duplicatas.
+5) Criar estrutura de projeto:
+   backend/app.py, backend/services/ofx_ingest.py, backend/services/llm_finance.py, backend/db.py, backend/models.py
+6) Variáveis .env: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, OPENAI_API_KEY
+7) IMPORTANTE: nunca expor OPENAI_API_KEY no frontend; somente no backend.
+8) Incluir um endpoint GET /transactions?from=&to=&category= para alimentar o dashboard.
+Entregue o código completo e instruções de execução.
+
+
+
+
+9) O que eu faria agora (pra você sair do zero hoje)
+
+Se você seguir essa ordem, você evita 90% das dores:
+
+Rodar um parser local (confirmar que seu OFX está sendo lido)
+
+Subir FastAPI com /import/ofx funcionando
+
+Criar tabelas no Supabase
+
+Conectar Lovable para listar transações
+
+Só então colocar LLM para categorizar/insights
+
+SUPABASE
+
+$8jyKHYmm.peMm!
+
+
+Felipe2026Db123

@@ -1,0 +1,38 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+
+
+# Segredos / configs locais
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Arquivos de extrato (não versionar)
+*.ofx
+
+# Outros
+*.log
+.DS_Store
+.env
+.env.*
+*.ofx
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+*.log
